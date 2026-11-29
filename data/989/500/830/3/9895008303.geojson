@@ -9,6 +9,18 @@
     "geom:bbox":"38.670505,-2.032075,41.559176,0.995236",
     "geom:latitude":-0.486039,
     "geom:longitude":40.182566,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Garissa",
+    "gn:country_code":"KE",
+    "gn:dem":155,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":197744,
+    "gn:latitude":-0.172,
+    "gn:longitude":40.041,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Garissa",
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "label:eng_x_preferred_longname":[
         "Garissa County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Garissa (1091911249). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 197744: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/197744"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008303,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1795932746,
     "wof:name":"Garissa",
     "wof:parent_id":85632329,
     "wof:placetype":"region",

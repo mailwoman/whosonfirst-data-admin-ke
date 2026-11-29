@@ -9,6 +9,18 @@
     "geom:bbox":"33.909829,-0.038522,34.443217,0.780251",
     "geom:latitude":0.385636,
     "geom:longitude":34.192311,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Busia",
+    "gn:country_code":"KE",
+    "gn:dem":1211,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":199987,
+    "gn:latitude":0.35,
+    "gn:longitude":34.17,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Busia",
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "label:eng_x_preferred_longname":[
         "Busia County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Busia (1091911075), Teso (1091912613). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 199987: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/199987"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008300,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1795932746,
     "wof:name":"Busia",
     "wof:parent_id":85632329,
     "wof:placetype":"region",

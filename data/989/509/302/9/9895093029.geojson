@@ -9,6 +9,18 @@
     "geom:bbox":"34.75077,-0.77024,34.75077,-0.77024",
     "geom:latitude":-0.77024,
     "geom:longitude":34.75077,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Thomas Magena home",
+    "gn:country_code":"KE",
+    "gn:dem":1818,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLG",
+    "gn:geonameid":13631342,
+    "gn:latitude":-0.77024,
+    "gn:longitude":34.75077,
+    "gn:modification_date":"2026-04-21",
+    "gn:name":"Thomas Magena home",
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091911277 (Gucha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13631342: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13631342"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895093029,
-    "wof:lastmodified":1795747145,
+    "wof:lastmodified":1795932746,
     "wof:name":"Thomas Magena home",
     "wof:parent_id":1091911277,
     "wof:placetype":"locality",

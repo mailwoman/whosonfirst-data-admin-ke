@@ -9,6 +9,18 @@
     "geom:bbox":"38.889711,0.180214,40.994374,3.690088",
     "geom:latitude":1.811359,
     "geom:longitude":40.034755,
+    "gn:admin1_code":"54",
+    "gn:asciiname":"Wajir",
+    "gn:country_code":"KE",
+    "gn:dem":261,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":178440,
+    "gn:latitude":1.75,
+    "gn:longitude":40.01667,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Wajir",
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "label:eng_x_preferred_longname":[
         "Wajir County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Wajir (1091912879). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 178440: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/178440"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008341,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1795932746,
     "wof:name":"Wajir",
     "wof:parent_id":85632329,
     "wof:placetype":"region",

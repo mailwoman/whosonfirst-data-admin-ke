@@ -9,6 +9,18 @@
     "geom:bbox":"40.214586,-2.47,41.557264,-1.661355",
     "geom:latitude":-2.047279,
     "geom:longitude":40.777607,
+    "gn:admin1_code":"30",
+    "gn:asciiname":"Lamu",
+    "gn:country_code":"KE",
+    "gn:dem":8,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":7667643,
+    "gn:latitude":-2.28,
+    "gn:longitude":40.9,
+    "gn:modification_date":"2022-12-09",
+    "gn:name":"Lamu",
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "label:eng_x_preferred_longname":[
         "Lamu County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Lamu (1091911825). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 7667643: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7667643"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008317,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1795932746,
     "wof:name":"Lamu",
     "wof:parent_id":85632329,
     "wof:placetype":"region",

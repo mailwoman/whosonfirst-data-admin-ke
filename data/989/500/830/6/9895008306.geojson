@@ -9,6 +9,18 @@
     "geom:bbox":"35.990402,-3.182801,37.942741,-1.046579",
     "geom:latitude":-2.120483,
     "geom:longitude":36.909712,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Kajiado",
+    "gn:country_code":"KE",
+    "gn:dem":1420,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":7667657,
+    "gn:latitude":-2.131,
+    "gn:longitude":36.878,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Kajiado",
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "label:eng_x_preferred_longname":[
         "Kajiado County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Kajiado (1091911399). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 7667657: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7667657"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008306,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1795932746,
     "wof:name":"Kajiado",
     "wof:parent_id":85632329,
     "wof:placetype":"region",

@@ -9,6 +9,18 @@
     "geom:bbox":"38.450401,-4.680056,39.643727,-3.564084",
     "geom:latitude":-4.144184,
     "geom:longitude":39.155341,
+    "gn:admin1_code":"28",
+    "gn:asciiname":"Kwale",
+    "gn:country_code":"KE",
+    "gn:dem":243,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":190106,
+    "gn:latitude":-4.13333,
+    "gn:longitude":39.2,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Kwale",
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "label:eng_x_preferred_longname":[
         "Kwale County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Kwale (1091911773). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 190106: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/190106"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008315,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1795932746,
     "wof:name":"Kwale",
     "wof:parent_id":85632329,
     "wof:placetype":"region",

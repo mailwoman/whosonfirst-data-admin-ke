@@ -9,6 +9,18 @@
     "geom:bbox":"36.705969,-0.968521,37.265971,-0.56265",
     "geom:latitude":-0.751664,
     "geom:longitude":37.004905,
+    "gn:admin1_code":"38",
+    "gn:asciiname":"Murang'A",
+    "gn:country_code":"KE",
+    "gn:dem":1715,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":185578,
+    "gn:latitude":-0.684,
+    "gn:longitude":36.994,
+    "gn:modification_date":"2022-12-09",
+    "gn:name":"Murang'A",
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "label:eng_x_preferred_longname":[
         "Murang'a County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Maragua (1091911931), Muranga (1091912291). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 185578: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/185578"
         }
     ],
     "mz:hierarchy_label":1,
@@ -66,7 +83,7 @@
         }
     ],
     "wof:id":9895008325,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1795932746,
     "wof:name":"Murang'a",
     "wof:parent_id":85632329,
     "wof:placetype":"region",

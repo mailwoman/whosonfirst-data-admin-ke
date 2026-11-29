@@ -9,7 +9,19 @@
     "geom:bbox":"36.58642,-0.98169,36.58642,-0.98169",
     "geom:latitude":-0.98169,
     "geom:longitude":36.58642,
+    "gn:admin1_code":"39",
+    "gn:asciiname":"Mai",
+    "gn:country_code":"KE",
+    "gn:dem":1891,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12718647,
+    "gn:latitude":-0.98169,
+    "gn:longitude":36.58642,
+    "gn:modification_date":"2024-01-18",
+    "gn:name":"Mai",
     "gn:population":20823,
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091912365 (Nakuru), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12718647: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12718647"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895093028,
-    "wof:lastmodified":1795747145,
+    "wof:lastmodified":1795932746,
     "wof:name":"Mai",
     "wof:parent_id":1091912365,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"35.008004,-0.722385,35.669391,0.029649",
     "geom:latitude":-0.364483,
     "geom:longitude":35.322786,
+    "gn:admin1_code":"21",
+    "gn:asciiname":"Kericho",
+    "gn:country_code":"KE",
+    "gn:dem":1956,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":192898,
+    "gn:latitude":-0.273,
+    "gn:longitude":35.383,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Kericho",
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "label:eng_x_preferred_longname":[
         "Kericho County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Buret (1091911035), Kericho (1091911533). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26. Bureti is a constituency of Kericho County, so the Buret record is a member here. Its boundary also covers places GeoNames files under Bomet County: 33 of the 62 GeoNames populated places inside it.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 192898: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/192898"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008308,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1795932746,
     "wof:name":"Kericho",
     "wof:parent_id":85632329,
     "wof:placetype":"region",

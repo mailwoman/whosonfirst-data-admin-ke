@@ -9,6 +9,18 @@
     "geom:bbox":"39.78171,2.17291,41.906838,4.285202",
     "geom:latitude":3.438789,
     "geom:longitude":40.736963,
+    "gn:admin1_code":"33",
+    "gn:asciiname":"Mandera District",
+    "gn:country_code":"KE",
+    "gn:dem":639,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":187895,
+    "gn:latitude":3.36667,
+    "gn:longitude":40.7,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Mandera",
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "label:eng_x_preferred_longname":[
         "Mandera County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Mandera (1091911881). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 187895: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/187895"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008320,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1795932746,
     "wof:name":"Mandera",
     "wof:parent_id":85632329,
     "wof:placetype":"region",
