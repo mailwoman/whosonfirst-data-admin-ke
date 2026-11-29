@@ -9,6 +9,18 @@
     "geom:bbox":"37.269423,-0.911977,37.935709,-0.158824",
     "geom:latitude":-0.598364,
     "geom:longitude":37.624301,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Embu",
+    "gn:country_code":"KE",
+    "gn:dem":1648,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":198474,
+    "gn:latitude":-0.425,
+    "gn:longitude":37.531,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Embu",
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "label:eng_x_preferred_longname":[
         "Embu County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Embu (1091911207), Mbeere (1091912055). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 198474: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/198474"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008302,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1795932746,
     "wof:name":"Embu",
     "wof:parent_id":85632329,
     "wof:placetype":"region",

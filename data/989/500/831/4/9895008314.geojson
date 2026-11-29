@@ -9,6 +9,18 @@
     "geom:bbox":"37.593741,-3.070012,39.060434,-0.049526",
     "geom:latitude":-1.485826,
     "geom:longitude":38.40741,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Kitui",
+    "gn:country_code":"KE",
+    "gn:dem":596,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":191037,
+    "gn:latitude":-1.835,
+    "gn:longitude":38.451,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Kitui",
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "label:eng_x_preferred_longname":[
         "Kitui County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Kitui (1091911681), Mwingi (1091912293). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 191037: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/191037"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008314,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1795932746,
     "wof:name":"Kitui",
     "wof:parent_id":85632329,
     "wof:placetype":"region",

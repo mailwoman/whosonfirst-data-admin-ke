@@ -9,6 +9,18 @@
     "geom:bbox":"35.014908,-1.03538,35.54507,-0.64634",
     "geom:latitude":-0.827247,
     "geom:longitude":35.274165,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Bomet",
+    "gn:country_code":"KE",
+    "gn:dem":1915,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":7667666,
+    "gn:latitude":-0.79,
+    "gn:longitude":35.35,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Bomet",
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "label:eng_x_preferred_longname":[
         "Bomet County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Bomet (1091910907). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 7667666: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7667666"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008298,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1795932746,
     "wof:name":"Bomet",
     "wof:parent_id":85632329,
     "wof:placetype":"region",

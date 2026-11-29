@@ -9,6 +9,18 @@
     "geom:bbox":"34.367756,0.435061,35.066062,1.148015",
     "geom:latitude":0.750433,
     "geom:longitude":34.639729,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Bungoma",
+    "gn:country_code":"KE",
+    "gn:dem":1532,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":200066,
+    "gn:latitude":0.66,
+    "gn:longitude":34.639,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Bungoma",
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "label:eng_x_preferred_longname":[
         "Bungoma County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Bungoma (1091910985), Mt Elgon (1091912267). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 200066: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/200066"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008299,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1795932746,
     "wof:name":"Bungoma",
     "wof:parent_id":85632329,
     "wof:placetype":"region",

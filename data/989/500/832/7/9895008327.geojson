@@ -9,6 +9,18 @@
     "geom:bbox":"34.740662,-0.105987,35.438468,0.563662",
     "geom:latitude":0.188556,
     "geom:longitude":35.114353,
+    "gn:admin1_code":"40",
+    "gn:asciiname":"Nandi",
+    "gn:country_code":"KE",
+    "gn:dem":1701,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":8051212,
+    "gn:latitude":0.055,
+    "gn:longitude":35.193,
+    "gn:modification_date":"2022-12-09",
+    "gn:name":"Nandi",
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "label:eng_x_preferred_longname":[
         "Nandi County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Nandi (1091912403). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 8051212: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8051212"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008327,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1795932746,
     "wof:name":"Nandi",
     "wof:parent_id":85632329,
     "wof:placetype":"region",

@@ -9,6 +9,18 @@
     "geom:bbox":"36.880171,-1.78,37.865442,-0.776188",
     "geom:latitude":-1.288343,
     "geom:longitude":37.407023,
+    "gn:admin1_code":"31",
+    "gn:asciiname":"Machakos",
+    "gn:country_code":"KE",
+    "gn:dem":1254,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":7667644,
+    "gn:latitude":-1.282,
+    "gn:longitude":37.408,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Machakos",
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "label:eng_x_preferred_longname":[
         "Machakos County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Machakos (1091911873). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 7667644: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7667644"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008318,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1795932746,
     "wof:name":"Machakos",
     "wof:parent_id":85632329,
     "wof:placetype":"region",

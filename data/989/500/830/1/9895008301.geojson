@@ -9,6 +9,18 @@
     "geom:bbox":"35.15776,0.169768,35.726371,1.319849",
     "geom:latitude":0.800048,
     "geom:longitude":35.538683,
+    "gn:admin1_code":"14",
+    "gn:asciiname":"Marakwet District",
+    "gn:country_code":"KE",
+    "gn:dem":2339,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":7667646,
+    "gn:latitude":0.99,
+    "gn:longitude":35.55,
+    "gn:modification_date":"2025-11-05",
+    "gn:name":"Elegeyo-Marakwet",
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "label:eng_x_preferred_longname":[
         "Elgeyo/Marakwet County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Keiyo (1091911493), Marakwet (1091911965). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 7667646: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7667646"
         }
     ],
     "mz:hierarchy_label":1,
@@ -66,7 +83,7 @@
         }
     ],
     "wof:id":9895008301,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1795932746,
     "wof:name":"Elgeyo/Marakwet",
     "wof:parent_id":85632329,
     "wof:placetype":"region",

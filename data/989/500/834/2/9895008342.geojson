@@ -9,6 +9,18 @@
     "geom:bbox":"34.771691,1.120161,35.788821,2.666481",
     "geom:latitude":1.725039,
     "geom:longitude":35.245421,
+    "gn:admin1_code":"55",
+    "gn:asciiname":"West Pokot District",
+    "gn:country_code":"KE",
+    "gn:dem":1316,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":178145,
+    "gn:latitude":1.75,
+    "gn:longitude":35.25,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"West Pokot",
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "label:eng_x_preferred_longname":[
         "West Pokot County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records West Pokot (1091912907). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 178145: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/178145"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008342,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1795932746,
     "wof:name":"West Pokot",
     "wof:parent_id":85632329,
     "wof:placetype":"region",

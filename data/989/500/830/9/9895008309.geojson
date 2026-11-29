@@ -9,6 +9,18 @@
     "geom:bbox":"36.498681,-1.308086,37.419697,-0.697654",
     "geom:latitude":-1.039084,
     "geom:longitude":36.884847,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Kiambu",
+    "gn:country_code":"KE",
+    "gn:dem":2229,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":192709,
+    "gn:latitude":-1.09,
+    "gn:longitude":36.699,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Kiambu",
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "label:eng_x_preferred_longname":[
         "Kiambu County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Kiambu (1091911571), Thika (1091912681). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26. The Thika record's boundary also covers places GeoNames files under Murang'a County: 45 of the 155 GeoNames populated places inside it.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 192709: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/192709"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008309,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1795932746,
     "wof:name":"Kiambu",
     "wof:parent_id":85632329,
     "wof:placetype":"region",
