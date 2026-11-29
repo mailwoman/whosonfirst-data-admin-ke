@@ -9,7 +9,19 @@
     "geom:bbox":"36.58537,-0.98855,36.58537,-0.98855",
     "geom:latitude":-0.98855,
     "geom:longitude":36.58537,
+    "gn:admin1_code":"39",
+    "gn:asciiname":"Maai Mahiu",
+    "gn:country_code":"KE",
+    "gn:dem":1832,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11834214,
+    "gn:latitude":-0.98855,
+    "gn:longitude":36.58537,
+    "gn:modification_date":"2023-12-21",
+    "gn:name":"Maai Mahiu",
     "gn:population":20823,
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091912365 (Nakuru), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11834214: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11834214"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895093025,
-    "wof:lastmodified":1795747145,
+    "wof:lastmodified":1795932746,
     "wof:name":"Maai Mahiu",
     "wof:parent_id":1091912365,
     "wof:placetype":"locality",

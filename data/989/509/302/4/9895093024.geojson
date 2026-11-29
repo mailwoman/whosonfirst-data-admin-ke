@@ -9,7 +9,19 @@
     "geom:bbox":"36.88021,-1.32323,36.88021,-1.32323",
     "geom:latitude":-1.32323,
     "geom:longitude":36.88021,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Imara Daima Estate",
+    "gn:country_code":"KE",
+    "gn:dem":1627,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":8477754,
+    "gn:latitude":-1.32323,
+    "gn:longitude":36.88021,
+    "gn:modification_date":"2024-08-03",
+    "gn:name":"Imara Daima Estate",
     "gn:population":52837,
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672951 (Nairobi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8477754: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8477754"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895093024,
-    "wof:lastmodified":1795747145,
+    "wof:lastmodified":1795932746,
     "wof:name":"Imara Daima Estate",
     "wof:parent_id":85672951,
     "wof:placetype":"locality",

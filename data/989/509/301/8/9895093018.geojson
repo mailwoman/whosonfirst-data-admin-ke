@@ -9,7 +9,19 @@
     "geom:bbox":"37.35701,-0.68393,37.35701,-0.68393",
     "geom:latitude":-0.68393,
     "geom:longitude":37.35701,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Wanguru",
+    "gn:country_code":"KE",
+    "gn:dem":1150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":178323,
+    "gn:latitude":-0.68393,
+    "gn:longitude":37.35701,
+    "gn:modification_date":"2023-12-21",
+    "gn:name":"Wanguru",
     "gn:population":51722,
+    "gn:timezone":"Africa/Nairobi",
     "iso:country":"KE",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890431357 (Kirinyaga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 178323: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/178323"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895093018,
-    "wof:lastmodified":1795747145,
+    "wof:lastmodified":1795932746,
     "wof:name":"Wanguru",
     "wof:parent_id":890431357,
     "wof:placetype":"locality",
