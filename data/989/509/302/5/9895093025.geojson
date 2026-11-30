@@ -47,6 +47,10 @@
             "citation":"GeoNames row 11834214: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/11834214"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8935851870816: \"24b9b9ef-fc2c-4773-88fa-554b0bf6892f\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11834214
+        "gn:id":11834214,
+        "ovtr:id":"24b9b9ef-fc2c-4773-88fa-554b0bf6892f"
     },
     "wof:country":"KE",
     "wof:geomhash":"e0773d2b7ea4cfdc7222212521b784a4",
@@ -73,7 +78,7 @@
         }
     ],
     "wof:id":9895093025,
-    "wof:lastmodified":1795932746,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maai Mahiu",
     "wof:parent_id":1091912365,
     "wof:placetype":"locality",

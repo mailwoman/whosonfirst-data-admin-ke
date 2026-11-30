@@ -26,6 +26,13 @@
     "lbl:bbox":"35.47738,0.63392,35.51738,0.67392",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 196185: \"Iten\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/196185"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -77,7 +84,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7646405,
+        "gn:id":196185,
         "wk:page":"Iten"
     },
     "wof:country":"KE",
@@ -92,7 +99,7 @@
         }
     ],
     "wof:id":1209933123,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Iten",
     "wof:parent_id":1091911493,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"41.03,-0.98417,41.07,-0.94417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8076519502800: \"cba6ebf9-ade6-4618-a281-f0ecf7504d27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,6 +45,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":444975,
+        "ovtr:id":"cba6ebf9-ade6-4618-a281-f0ecf7504d27",
         "wk:page":"Ilkabere"
     },
     "wof:country":"KE",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1327203581,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ilkabere",
     "wof:parent_id":1091911249,
     "wof:placetype":"locality",

@@ -9,11 +9,19 @@
     "geom:bbox":"39.562997,-4.152276,39.76289,-3.920342",
     "geom:latitude":-4.015233,
     "geom:longitude":39.653721,
+    "gn:population":1208333,
     "iso:country":"KE",
     "lbl:latitude":-4.04563,
     "lbl:longitude":39.661174,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 186301: \"geonameid=186301 name=Mombasa feature=P.PPLA country=KE admin1=37 latitude=-4.05466 longitude=39.66359 population=1208333\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/186301"
+        }
+    ],
     "mps:latitude":-3.999937,
     "mps:longitude":39.669073,
     "mz:hierarchy_label":1,
@@ -442,6 +450,7 @@
         "quattroshapes"
     ],
     "src:lbl_centroid":"whosonfirst",
+    "src:population":"geonames",
     "wof:belongsto":[
         102191573,
         85632329,
@@ -476,11 +485,13 @@
         }
     ],
     "wof:id":421189991,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Old Mombasa",
     "wof:parent_id":1091912207,
     "wof:placetype":"locality",
+    "wof:population":1208333,
+    "wof:population_rank":12,
     "wof:repo":"whosonfirst-data-admin-ke",
     "wof:superseded_by":[],
     "wof:supersedes":[],

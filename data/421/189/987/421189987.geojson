@@ -13,6 +13,12 @@
     "lbl:bbox":"37.479427,-2.935353,37.519427,-2.895353",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8336506065506: \"f547ebac-2030-4423-b7b4-915725c81cb3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":1528671,
+        "ovtr:id":"f547ebac-2030-4423-b7b4-915725c81cb3",
         "qs_pg:id":1118169,
         "wd:id":"Q6668441"
     },
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":421189987,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oloitokitok",
     "wof:parent_id":1091911399,
     "wof:placetype":"locality",

@@ -10,12 +10,24 @@
     "geom:latitude":-4.05361,
     "geom:longitude":39.675664,
     "gn:country":"KE",
+    "gn:population":1208333,
     "iso:country":"KE",
     "lbl:bbox":"39.655664,-4.07361,39.695664,-4.03361",
     "lbl:latitude":-4.05361,
     "lbl:longitude":39.675664,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 186301: \"geonameid=186301 name=Mombasa feature=P.PPLA country=KE admin1=37 latitude=-4.05466 longitude=39.66359 population=1208333\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/186301"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db spr (id=1091912207): \"1091912207 | Mombasa | county | KE | parent_id 9895008324 | -3.999937,39.669073\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -342,11 +354,17 @@
     "qs_pg:woe_id":1528335,
     "src:geom":"qs_pg",
     "src:lbl_centroid":"qs_pg",
+    "src:population":"geonames",
     "woe:adm0_id":23424863,
     "woe:name_adm0":"Kenya",
     "woe:name_adm1":"Coast",
     "woe:placetype":"Town",
-    "wof:belongsto":[],
+    "wof:belongsto":[
+        85632329,
+        102191573,
+        1091912207,
+        9895008324
+    ],
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":1528335,
@@ -358,17 +376,20 @@
     "wof:geomhash":"c0c6b6bbbf9910c8765ec6c196511093",
     "wof:hierarchy":[
         {
-            "continent_id":-1,
-            "country_id":-1,
+            "continent_id":102191573,
+            "country_id":85632329,
+            "county_id":1091912207,
             "locality_id":1125904105,
-            "region_id":-1
+            "region_id":9895008324
         }
     ],
     "wof:id":1125904105,
-    "wof:lastmodified":1690938077,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mombasa",
-    "wof:parent_id":-1,
+    "wof:parent_id":1091912207,
     "wof:placetype":"locality",
+    "wof:population":1208333,
+    "wof:population_rank":12,
     "wof:repo":"whosonfirst-data-admin-ke",
     "wof:superseded_by":[],
     "wof:supersedes":[],

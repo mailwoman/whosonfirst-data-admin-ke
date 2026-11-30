@@ -26,6 +26,12 @@
     "lbl:bbox":"36.71333,-1.00333,36.75333,-0.96333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8013917480846: \"504a5f7e-c3d5-4ce7-b733-68ee1333ea9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,6 +45,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":195483,
+        "ovtr:id":"504a5f7e-c3d5-4ce7-b733-68ee1333ea9c",
         "wk:page":"Kagwongo"
     },
     "wof:country":"KE",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1327292311,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kagwongo",
     "wof:parent_id":1091911571,
     "wof:placetype":"locality",

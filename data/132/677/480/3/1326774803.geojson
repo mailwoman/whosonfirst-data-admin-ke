@@ -26,6 +26,17 @@
     "lbl:bbox":"34.45922,-1.25943,34.49922,-1.21943",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 196251: \"Isebania\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/196251"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8793807495719: \"69b199b1-b3f7-4e0d-a920-d02eefa646cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9972537
+        "gn:id":196251,
+        "ovtr:id":"69b199b1-b3f7-4e0d-a920-d02eefa646cc"
     },
     "wof:country":"KE",
     "wof:geomhash":"7b3cbff9bfc61cab7d4eba919ebed432",
@@ -52,7 +64,7 @@
         }
     ],
     "wof:id":1326774803,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Isibania",
     "wof:parent_id":1091911753,
     "wof:placetype":"locality",

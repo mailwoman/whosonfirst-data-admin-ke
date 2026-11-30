@@ -26,6 +26,12 @@
     "lbl:bbox":"40.24773,-2.51578,40.28773,-2.47578",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620036178203: \"2e4129a4-136d-4676-8a61-a8805519818e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,6 +50,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":199798,
+        "ovtr:id":"2e4129a4-136d-4676-8a61-a8805519818e",
         "wk:page":"Chathoro"
     },
     "wof:country":"KE",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310036135,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Handarako",
     "wof:parent_id":1091912587,
     "wof:placetype":"locality",

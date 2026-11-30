@@ -26,6 +26,12 @@
     "lbl:bbox":"40.2741,-2.52032,40.3141,-2.48032",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8927473242372: \"ecd17275-e293-4837-a37f-53d40e5987c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":180767
+        "gn:id":180767,
+        "ovtr:id":"ecd17275-e293-4837-a37f-53d40e5987c0"
     },
     "wof:country":"KE",
     "wof:geomhash":"c53c4673d56d97327f62925ec337e220",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242907255,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Samikaro",
     "wof:parent_id":1091912587,
     "wof:placetype":"locality",

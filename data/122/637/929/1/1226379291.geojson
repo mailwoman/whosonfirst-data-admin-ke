@@ -26,6 +26,12 @@
     "lbl:bbox":"37.08353,1.52655,37.12353,1.56655",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775670093214: \"88652dbc-d658-4b28-899f-45800dbc542d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10345183
+        "gn:id":10345183,
+        "ovtr:id":"88652dbc-d658-4b28-899f-45800dbc542d"
     },
     "wof:country":"KE",
     "wof:geomhash":"a980b555e43238a2778a55dd582455c5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226379291,
-    "wof:lastmodified":1795728400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Latakweny",
     "wof:parent_id":1091912581,
     "wof:placetype":"locality",

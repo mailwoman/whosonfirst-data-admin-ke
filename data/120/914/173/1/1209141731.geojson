@@ -26,6 +26,12 @@
     "lbl:bbox":"40.85706,0.51671,40.89706,0.55671",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516826010853: \"c65cf47a-0dda-4c63-b2a9-65892b88da9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10220151
+        "gn:id":10220151,
+        "ovtr:id":"c65cf47a-0dda-4c63-b2a9-65892b88da9d"
     },
     "wof:country":"KE",
     "wof:geomhash":"c3f0aa65ef0fcfddb28192e011c1058c",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209141731,
-    "wof:lastmodified":1566727009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dadaj-Bula",
     "wof:parent_id":85632329,
     "wof:placetype":"locality",
